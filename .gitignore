@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.angular/
+.expo/
+coverage/
+.env
+*.sqlite*
+.atl/

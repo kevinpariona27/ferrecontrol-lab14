@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "FerreControl",
+    "slug": "ferrecontrol-mobile",
+    "version": "1.0.0",
+    "plugins": [["expo-camera", { "cameraPermission": "Permití usar la cámara para escanear productos." }]],
+    "android": { "package": "com.ferrecontrol.mobile" }
+  }
+}

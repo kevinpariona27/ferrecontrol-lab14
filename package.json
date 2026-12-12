@@ -1,0 +1,14 @@
+{
+  "name": "ferrecontrol-lab14",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test:domain": "node --test packages/inventory-domain/*.test.mjs",
+    "test:api": "node --test apps/api/*.test.mjs",
+    "start:api": "node apps/api/server.mjs",
+    "build": "npm run build --workspace @ferrecontrol/web"
+  }
+}
